@@ -1,0 +1,8 @@
+{
+  "name": "Mysterious Psychology",
+  "description": "A Psychology Learning Community For People Who Want to Understand Human Behaviour at a Level Most People Will Never Reach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
